@@ -21,7 +21,8 @@ doi: 10.46430/phen0138
 ---
 
 <div class="alert alert-info">
-<b>Technical Context:</b>
+<h3>Technical Context for this lesson:</h3>
+  <br>
   <dl>
     <dt><b>Computing environment</b></dt>
     <dd>Mac, Linux, Windows.</dd>
