@@ -23,13 +23,13 @@ doi: 10.46430/phen0138
 <div class="alert alert-info">
   <h3>Technical context for this lesson</h3>
   <p><em>This box gives an at-a-glance overview of the technical context for this lesson: the software and data it uses, the hardware and services it needs, and the operating systems on which it was tested during peer review.</em></p>
-  <dl>
-  <br>
-  <dl>
+   <dl>
     <dt><b>Computing environment:</b></dt>
     <dd>Mac, Linux, Windows.</dd>
     <dt><b>Tested compatibility:</b></dt>
     <dd>macOS Sequoia (version 15), macOS Tahoe (version 26), Ubuntu v 24 LTS.</dd>
+    <dt><b>Hardware or resource requirements:</b></dt>
+    <dd>4 GB of RAM, 2 GB of free disk space.</dd>
     <dt><b>Software and dependencies:</b></dt>
     <dd>Java 11 or newer. Java 17 or newer is recommended.</dd>
     <dt><b>Software reference:</b></dt>
@@ -38,8 +38,6 @@ doi: 10.46430/phen0138
     <dd>WARC files downloaded from the End of Term Web Archive.</dd>
     <dt><b>Data citation:</b></dt>
     <dd>Alam, S., & Phillips, M. E. (2026). End of term datasets. End of Term Web Archive. <a href="https://eotarchive.org/data/">eotarchive.org/data</a>.</dd>
-    <dt><b>Hardware or resource requirements:</b></dt>
-    <dd>4 GB of RAM, 2 GB of free disk space.</dd>
     <dt><b>External services:</b></dt>
     <dd>Data is downloaded from the End of Term Web Archive during the lesson.</dd>
   </dl>
