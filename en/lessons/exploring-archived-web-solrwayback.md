@@ -21,13 +21,15 @@ doi: 10.46430/phen0138
 ---
 
 <div class="alert alert-info">
-<h4>Technical Context</h4>
+  <h3>Technical context for this lesson</h3>
+  <p><em>This box gives an at-a-glance overview of the technical context for this lesson: the software and data it uses, the hardware and services it needs, and the operating systems on which it was tested during peer review.</em></p>
+  <dl>
   <br>
   <dl>
     <dt><b>Computing environment:</b></dt>
     <dd>Mac, Linux, Windows.</dd>
     <dt><b>Tested compatibility:</b></dt>
-    <dd>macOS Sequoia (version 15), macOS Tahoe (version 26), Ubuntu v 24 LTS. Tested 2026.</dd>
+    <dd>macOS Sequoia (version 15), macOS Tahoe (version 26), Ubuntu v 24 LTS.</dd>
     <dt><b>Software and dependencies:</b></dt>
     <dd>Java 11 or newer. Java 17 or newer is recommended.</dd>
     <dt><b>Software reference:</b></dt>
