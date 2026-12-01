@@ -1,5 +1,5 @@
 ---
-title: "Search and Explore the Archived Web with SolrWayback"
+title: "Searching and Exploring the Archived Web with SolrWayback"
 slug: exploring-archived-web-solrwayback
 layout: lesson
 collection: lessons
@@ -12,10 +12,10 @@ reviewers:
 editors:
 - Caio Mello
 review-ticket: https://github.com/programminghistorian/ph-submissions/issues/696
-difficulty: 3
+difficulty: 2
 activity: presenting
 topics: [web-archiving, distant-reading]
-abstract: Sources from web archives are central for understanding the 1990s and the following decades. These sources are however hard to access as they are stored in technical WARC files built for preservation rather than research. This lesson introduces SolrWayback, an open-source search and discovery tool for web archives, and shows you how to set it up locally and load a small sample of WARC files.
+abstract: Sources from the archived web offer enormous potential for research. They can, however, be difficult to access as they are stored in technical WARC files built for preservation rather than research. This lesson introduces SolrWayback, an open-source search and discovery tool for web archives, and shows you how to set it up locally and load a small sample of WARC files.
 avatar_alt: A circular engraving depicts a sun setting over a calm body of water, with horizontal lines suggesting ripples and reflections and dark foliage along the right-hand shoreline.
 doi: 10.46430/phen0138
 ---
@@ -123,11 +123,11 @@ There are also commands for closing both parts of the system: `./tomcat-9/bin/sh
 
 To start the two parts of the application on Windows, you need to navigate to two different directories inside the current directory and run the following commands:
 
-To start the interface navigate to `tomcat-9\bin\` by typing `cd .\tomcat-9\bin`. From here, you can start the first part of the application by typing `startup.bat` and pressing Enter. This might open another CLI. It is important that you let this window stay open.
+To start the interface, navigate to `tomcat-9\bin\` by typing `cd .\tomcat-9\bin`. From here, you can start the first part of the application by typing `startup.bat` and pressing Enter. This might open another CLI. It is important that you let this window stay open.
 
-To start the search engine in the application, you need to navigate back to the outer level of the bundle directory. When you are inside the `tomcat-9\bin` directory, this can be achieved by typing `cd ../..`. This command moves you up two levels, and you can now move into the `solr-9\bin\` directory. This is done by typing `cd solr-9\bin\`. From here, you can type `solr.cmd start -c` to start the search engine of the application.
+To start the search engine in the application, you need to navigate back to the outer level of the bundle directory. To do this, type `cd ../..` when you are inside the `tomcat-9\bin` directory. This command moves you up two levels, and from there you can now move into the `solr-9\bin\` directory by typing `cd solr-9\bin\`. From here, you can type `solr.cmd start -c` to start the search engine of the application.
 
-There are also commands for closing both parts of the system: `shutdown.bat` and `solr.cmd stop` when you are located in their individual directories. If you restart your computer or run any of the shutdown commands, you will need to run the start up commands again.
+There are also commands for closing both parts of the system: `shutdown.bat` and `solr.cmd stop` when you are located in their respective directories. If you restart your computer or run any of the shutdown commands, you will need to run the start up commands again.
 
 Now you have SolrWayback running. To verify that it runs, you can access the application in your web browser by entering the URL: `http://localhost:8080/solrwayback/`. When accessing the application by URL, it is important to remember to type in the full address. Here you should see the front page of the application, which looks like this:
 
@@ -135,11 +135,11 @@ Now you have SolrWayback running. To verify that it runs, you can access the app
 
 You have now started the application successfully and are ready to acquire the WARC files used in this lesson from the End of Term Web Archive and make them searchable in the system.
 
-## Acquire WARC Files
+## Acquiring WARC Files
 
-During this lesson, you will work with WARC files from the End of Term Web Archive (EOTWA). This web archive collection originates from a collaborative initiative between the Library of Congress, the Internet Archive, the University of North Texas, the California Digital Library, and the U.S. Government Printing Office.
+In this lesson, you will work with WARC files from the End of Term Web Archive (EOTWA). This web archive collection originates from a collaborative initiative between the Library of Congress, the Internet Archive, the University of North Texas, the California Digital Library, and the U.S. Government Printing Office.
 
-The collection preserves U.S. government websites at the end of presidential administrations.[^18] The EOTWA has done this systematically since 2008, with its collections growing exponentially between elections.
+The collection preserves U.S. government websites at the end of presidential administrations.[^18] The EOTWA has done this systematically since 2008, with its collections growing exponentially with each election.
 
 <div class="table-wrapper" markdown="block">
 
@@ -174,7 +174,7 @@ For now, save these files in their own directory or leave them in your Downloads
 Before you start the indexing process, please make sure that you are using a compatible Java version. Java 17 is preferred, but versions 21 and 23 also work. This can be checked by executing the command <code>java -version</code> in your terminal.
 </div>
 
-SolrWayback uses a search engine named [Solr](https://perma.cc/D27F-A8EA). To make your WARC files available for querying in SolrWayback, you need to index the files. This process is dependent on your operating system, just like the start-up above. 
+SolrWayback uses a search engine named [Solr](https://perma.cc/D27F-A8EA). To make your WARC files available for querying in SolrWayback, you need to index them in Solr. This process is dependent on your operating system, just like the start-up above. 
 
 The first thing you need to do is move the WARC files you downloaded previously to their permanent location. For this lesson, please move them into the directory `indexing/warcs1` inside the `solrwayback_package_5.5.0` directory. Once indexed, WARC files cannot be moved without breaking playback. If you move them, you will need to rebuild the index. After moving the files to their intended location, run the following commands in your command-line interface (CLI), such as Terminal or PowerShell.
 
@@ -210,9 +210,9 @@ You are now ready to start exploring your collection and discover sources that c
 
 To analyse politicians' views on immigration, a starting point could be a simple search query for the word `immigration`. In your small subset of the overall collection, this query provides you with 233 results. If you click the top result coming from the URL `http://localhost:8080/solrwayback/services/web/20090514060646/http://bilirakis.house.gov/index.php?option=com_content&task=view&id=193&Itemid=132`, you are presented with a replayed version of the archived webpage.
 
-This webpage was harvested on 14 May 2009. When you first view the Bilirakis website from 2009, it appears visually incomplete. To understand why, consider how the web, and by extension the archived web, is structured. The web is inherently fragmented, meaning that when you view a website, the text could be stored on one server and an image on another.[^3] 
+This webpage was harvested from Congressman Bilirakis' website on 14 May 2009. When you first view the archived page, it appears visually incomplete. To understand why, consider how the web, and by extension the archived web, is structured. The web is inherently fragmented, meaning that when you view a website, the text could be stored on one server and an image on another.[^3] 
 
-This fragmentation of source material also means that you cannot expect sources to be shown in a complete state in the lesson collection that you are working with here. Parts of the resources that are used to construct the webpage simply aren't available in the few archival sources that you have in hand through this lesson. The replay would almost certainly be more complete with a larger portion of the EOTWA collection.  
+This fragmentation of source material also means that you cannot expect sources to be shown in a complete state in the lesson collection that you are working with here. Parts of the resources that are used to construct the webpage simply aren't available in the small subset of archived material used in this lesson. The replay would almost certainly be more complete with a larger portion of the EOTWA collection.  
 
 {% include figure.html filename="en-or-exploring-archived-web-solrwayback-03.png" alt="Archived playback of the Bilirakis congressional website from 2009 rendered with missing images and broken layout due to incomplete archiving" caption="Figure 3. Playback of Bilirakis website from 2009" %}
 
@@ -241,7 +241,7 @@ This includes traditional use of [Boolean operators](https://perma.cc/LC8B-CLPH)
 
 </div>
 
-The searching strategies above are often available in all sorts of information retrieval systems and they provide a basis for constructing complex queries. SolrWayback also provides searching capabilities that are tailored towards the specific content from archived web material. 
+The searching strategies above are commonly available in all sorts of information retrieval systems and they provide a basis for constructing complex queries. SolrWayback also provides searching capabilities that are tailored specifically to searching archived web material. 
 
 The [warc-indexer](https://doi.org/10.5281/zenodo.18183416) parsed and analysed content and metadata for each document during the indexing step above. In practice, this means much of the metadata is searchable in specific *fields*. A specific field can contain one type of content and only that type. 
 
@@ -263,7 +263,7 @@ You have now learned the basics of how the search field functions. As you will s
 
 Throughout this lesson, you are working with a small subset of a larger collection. When working with the archived web, you will often sift through millions of documents, including multiple copies of identical documents, as archiving technologies capture URLs even when an identical copy of the source already exists in the collection. 
 
-The grouped search functionality in SolrWayback collapses results by URL into one when ticked. This can be very useful when exploring collections containing a larger number of sources. 
+The `Grouped Search` functionality in SolrWayback collapses results with the same URL into a single result when ticked. This can be very useful when exploring collections containing a larger number of sources. 
 
 The `URL Search` button provides another useful function. It is particularly helpful in a common situation: when you have a collection of material and want to find a specific webpage at a particular URL.
 
@@ -295,23 +295,23 @@ The archived web (and the live web) is inherently fragmented. This fragmentation
 
 The archived website can be navigated in the same manner as a live website. Live and archived versions of web material are strongly dependent on hyperlinks for navigation.[^7] 
 
-Navigating the live web is, however, simpler than navigating archived links. In a web archive, clicking a link in an open document can shift the temporal context. These shifts are rarely made visible to users. Because browsing the live web is second nature, you likely click through multiple links each day without thinking about it. Clicking a link in SolrWayback’s playback view works in the same way, but you need to be aware that the temporal context may change without your knowledge. To illustrate this behaviour, consider the following example:
+Navigating the live web, however, differs in an important way from navigating archived links. In a web archive, clicking a link in an open document can shift the temporal context. These shifts are rarely made visible to users. Because browsing the live web is second nature, you likely click through multiple links each day without thinking about it. Clicking a link in SolrWayback’s playback view works in the same way, but you need to be aware that the temporal context may change without your knowledge. To illustrate this behaviour, consider the following example:
 
-Imagine that you are interested in Congressman Gus Bilirakis’s website because it explicitly states his position on immigration. The website was archived on 14 May 2009. In the complete archive, multiple copies of its homepage would probably exist. When researching the webpage, you might click on links such as ‘Newsroom’ or ‘Issues’. The playback software would then redirect you to an archived version of the linked page with a harvest time closest to that of the current page. This is difficult to demonstrate using your small subset of the EOTWA collection, as you have limited access to archived versions of linked pages.
+Imagine that you are interested in Congressman Gus Bilirakis’s website because it explicitly states his position on immigration. The website was archived on 14 May 2009. In the complete archive, multiple copies of its homepage would probably exist. When researching the webpage, you might click on links such as ‘Newsroom’ or ‘Issues’. The playback software would then redirect you to an archived version of the linked page with a harvest time closest to that of the current page, but it’s important to keep in mind that the linked page may have been harvested at a very different time from the initial webpage. 
 
-Let’s use the Bilirakis website to explore what would happen if you were interested in the congressman’s views on education. You might have developed a theory about a connection between elected members of Congress’s views on immigration and education. You would therefore be interested in following the link to his webpage on education.
+This behaviour is difficult to demonstrate using your small subset of the EOTWA collection, as you have limited access to archived versions of linked pages. Let’s use the Bilirakis website to explore what would happen if you were interested in the congressman’s views on education. You might have developed a theory about a connection between elected members of Congress’s views on immigration and education. You would therefore be interested in following the link to his webpage on education.
 
 When you click this link, you would be taken to an archived version of his webpage on education. However, you might also have unknowingly shifted between time periods. You started on a page archived on 14 May 2009, but the link you followed might lead to a version from an entirely different year. In effect, you could have travelled through time without realising it. The linked page might not have been archived on 14 May 2009, or even during 2009 at all.
 
-If this is the case and the archive has a version of the requested page from 2008, 2010 or 2015, the playback engine in the software would show the version of the site that is closest in time. It would not tell you that your temporal context has shifted. 
+If this is the case and the archive has a version of the requested page from 2008, 2010 or 2015, the playback engine in the software would show the version of the page that is closest in time. But it would not tell you that your temporal context has shifted. 
 
-In SolrWayback and other Wayback-based web archives, such as the Internet Archive, the harvest date can always be extracted from the archival URL. Return to the Bilirakis front page in your SolrWayback collection which should be available at the following page: `http://localhost:8080/solrwayback/services/web/20090514061634/http://bilirakis.house.gov/index.php?option=com_search&searchword=index.php?option=com_search&searchword=The%20Congenital%20Heart%20Futures%20Act&submit=Search&searchphrase=any&ordering=newest`. 
+In SolrWayback and other Wayback-based web archives, such as the Internet Archive, you can, however, always check the harvest date and time by reading the archival URL. Return to the Bilirakis front page in your SolrWayback collection which should be available at the following URL: `http://localhost:8080/solrwayback/services/web/20090514061634/http://bilirakis.house.gov/index.php?option=com_search&searchword=index.php?option=com_search&searchword=The%20Congenital%20Heart%20Futures%20Act&submit=Search&searchphrase=any&ordering=newest`. 
 
-The `/web/20090514061634` part of the URL would also be present if you had accessed the source in the Internet Archive or any other web archive. The 14-digit number is a timestamp in the format YYYYMMDDHHMMSS. When you click a link in SolrWayback this date changes to the version closest in time to the page you came from. In SolrWayback harvest date information can also be read in the toolbar accessible in the top left corner of the playback view. 
+The `/web/20090514061634` part of the URL would also be present if you had accessed the source in the Internet Archive or any other Wayback-based web archive. The 14-digit number is a timestamp in the format YYYYMMDDHHMMSS. When you click a link in SolrWayback, this date changes to the version closest in time to the page you came from. In SolrWayback, harvest date information can also be read in the toolbar accessible in the top left corner of the playback view. 
 
 {% include figure.html filename="en-or-exploring-archived-web-solrwayback-07.png" alt="Archived webpage playback in SolrWayback with an arrow indicating the toolbar toggle icon in the top left corner" caption="Figure 7. Toolbar location" %}
 
-The toolbar provides a human-readable version of the harvest date and a quick overview of how much material is available on the given page. The time of collection can either be extracted directly from the URL or read in the toolbar.
+The toolbar provides a human-readable version of the harvest date and a quick overview of how much material is available on the given page. The time of collection can also be read either directly from the URL or in the toolbar.
 
 {% include figure.html filename="en-or-exploring-archived-web-solrwayback-08.png" alt="Expanded SolrWayback playback toolbar showing the human-readable harvest date and a summary count of available page resources" caption="Figure 8. Toolbar content" %}
 
@@ -329,7 +329,7 @@ Collections of archived web material are often extremely large. Access to web ar
 
 {% include figure.html filename="en-or-exploring-archived-web-solrwayback-10.png" alt="The toolbox icon button highlighted below the SolrWayback search bar" caption="Figure 10. Button for opening the toolbox" %}
 
-The following section provides a brief overview of how these tools can be used to explore your collection with the purpose of discovering sources that can be interpreted as part of the initial research question of this lesson. To make sure you can follow along, please run a query for everything: `*:*`. Then click the toolbox icon, and the following page will appear:
+The following section provides a brief overview of how these tools can be used to explore your collection and discover sources that may be relevant to the initial research question of this lesson. To make sure you can follow along, please run a query for everything: `*:*`. Then click the toolbox icon, and the following page will appear:
 
 {% include figure.html filename="en-or-exploring-archived-web-solrwayback-11.png" alt="SolrWayback toolbox panel listing five tools: Wordcloud, Link Graph, Domain stats, Link graph Gephi export, and Ngram Netarchive, each with an input field" caption="Figure 11. View of the SolrWayback toolbox" %}
 
