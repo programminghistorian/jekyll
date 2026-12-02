@@ -31,7 +31,7 @@ doi: 10.46430/phen0138
     <dt><b>Hardware or resource requirements:</b></dt>
     <dd>4 GB of RAM, 2 GB of free disk space.</dd>
     <dt><b>Software and dependencies:</b></dt>
-    <dd>Java 11 or newer. Java 17 or newer is recommended.</dd>
+    <dd>SolrWayback (version 5.5.0). Java (minimum version 11; version 17 recommended).</dd>
     <dt><b>Data:</b></dt>
     <dd>WARC files downloaded from the End of Term Web Archive.</dd>
     <dt><b>External services:</b></dt>
