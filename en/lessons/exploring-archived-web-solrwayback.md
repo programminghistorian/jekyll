@@ -3,7 +3,7 @@ title: "Searching and Exploring the Archived Web with SolrWayback"
 slug: exploring-archived-web-solrwayback
 layout: lesson
 collection: lessons
-date: 2026-12-02
+date: 2026-12-03
 authors:
 - Victor Harbo Johnston
 reviewers:
@@ -24,7 +24,7 @@ doi: 10.46430/phen0138
   <h3>Technical context for this lesson</h3>
   <p><em>This box gives an at-a-glance overview of the technical context for this lesson: the software and data it uses, the hardware and services it needs, and the operating systems on which it was tested during peer review.</em></p>
    <dl>
-    <dt><b>Computing environment:</b></dt>
+    <dt><b>Computing environments supported:</b></dt>
     <dd>Mac, Linux, Windows.</dd>
     <dt><b>Tested compatibility:</b></dt>
     <dd>macOS Sequoia (version 15), macOS Tahoe (version 26), Ubuntu v 24 LTS.</dd>
@@ -32,12 +32,8 @@ doi: 10.46430/phen0138
     <dd>4 GB of RAM, 2 GB of free disk space.</dd>
     <dt><b>Software and dependencies:</b></dt>
     <dd>Java 11 or newer. Java 17 or newer is recommended.</dd>
-    <dt><b>Software reference:</b></dt>
-    <dd>Egense, T., Eskildsen, T., Lauridsen, J., O'Brien, B., Jackson, A., Bellony, L., Thøgersen, J., & Johnston, V. H. (2026). SolrWayback (Version 5.5.0) [Computer software]. Zenodo. <a href="https://doi.org/10.5281/zenodo.22768996">doi.org/10.5281/zenodo.22768996</a>.</dd>
     <dt><b>Data:</b></dt>
     <dd>WARC files downloaded from the End of Term Web Archive.</dd>
-    <dt><b>Data citation:</b></dt>
-    <dd>Alam, S., & Phillips, M. E. (2026). End of term datasets. End of Term Web Archive. <a href="https://eotarchive.org/data/">eotarchive.org/data</a>.</dd>
     <dt><b>External services:</b></dt>
     <dd>Data is downloaded from the End of Term Web Archive during the lesson.</dd>
   </dl>
@@ -384,6 +380,11 @@ You’ve successfully installed SolrWayback on your local computer and downloade
 SolrWayback enables you to perform complex searches across archived web material without requiring you to know the precise URL of a page you want to find. By searching and navigating archived web sources in SolrWayback, you can take a problem-driven approach where research questions drive the exploration. This lesson has shown you how to construct complex queries, discover and navigate archived web material while remaining attentive to the temporal complexity of web archives. 
 
 SolrWayback also includes tools for the initial distant reading of archived web collections. This toolbox can provide a starting point for further computational analysis. Some of these tools are particularly useful when working with larger collections containing material captured at different times, as they can help you investigate changes over time. With these methods in hand, you are prepared to begin exploring larger collections of archived web material.
+
+## Software and Data References
+
+- Egense, T., Eskildsen, T., Lauridsen, J., O'Brien, B., Jackson, A., Bellony, L., Thøgersen, J., & Johnston, V. H. (2026). SolrWayback (Version 5.5.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.22768996](doi.org/10.5281/zenodo.22768996).
+- Alam, S., & Phillips, M. E. (2026). End of term datasets. End of Term Web Archive. [https://eotarchive.org/data/](https://eotarchive.org/data/).
 
 
 ## Endnotes
