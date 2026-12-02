@@ -27,8 +27,8 @@ doi: 10.46430/phen0023
 
 {% include toc.html %}
 
-<div class="alert alert-info">
-<p>Since this lesson was published, the Powerhouse Museum changed its name and website. As a result, the object URLs in the dataset (for example, <code>http://www.powerhousemuseum.com/collection/database/?irn=331336</code>) now lead to the museum’s homepage, not to the object. The objects can now be found at URLs in the form <code>https://collection.powerhouse.com.au/object/331336</code>. The object number is the same, but the web address in front of it has changed: the number following <code>?irn=</code> in the old URL now follows <code>/object/</code> in the new one. Readers can update the links in OpenRefine: select Edit cells > Transform on the URL column, then enter <code>"https://collection.powerhouse.com.au/object/" + value.split("irn=")[1]</code>. That will keep the object number from each of the old URLs and add it to the end of the new address.</p>
+<div class="alert alert-warning">
+<p>Since this lesson was published, the Powerhouse Museum changed its name and website. As a result, the object URLs in the dataset (for example, <code>http://www.powerhousemuseum.com/collection/database/?irn=331336</code>) now lead to the museum’s homepage, not to the object. The objects can now be found at URLs in the form <code>https://collection.powerhouse.com.au/object/331336</code>. The object number is the same, but the web address in front of it has changed: the number following <code>?irn=</code> in the old URL now follows <code>/object/</code> in the new one. Readers can update the links in OpenRefine by selecting <em>Edit cells</em> > <em>Transform</em> on the URL column, then entering <code>"https://collection.powerhouse.com.au/object/" + value.split("irn=")[1]</code>. That will keep the object number from each of the old URLs and add it to the end of the new address.</p>
 December 2026.
 </div>
 
