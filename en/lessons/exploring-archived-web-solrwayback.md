@@ -383,7 +383,7 @@ SolrWayback also includes tools for the initial distant reading of archived web 
 
 ## Software and Data References
 
-- Egense, T., Eskildsen, T., Lauridsen, J., O'Brien, B., Jackson, A., Bellony, L., Thøgersen, J., & Johnston, V. H. (2026). SolrWayback (Version 5.5.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.22768996](doi.org/10.5281/zenodo.22768996).
+- Egense, T., Eskildsen, T., Lauridsen, J., O'Brien, B., Jackson, A., Bellony, L., Thøgersen, J., & Johnston, V. H. (2026). SolrWayback (Version 5.5.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.22768996](https://doi.org/10.5281/zenodo.22768996).
 - Alam, S., & Phillips, M. E. (2026). End of term datasets. End of Term Web Archive. [https://eotarchive.org/data/](https://eotarchive.org/data/).
 
 
