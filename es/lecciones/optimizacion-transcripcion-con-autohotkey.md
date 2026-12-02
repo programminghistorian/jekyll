@@ -16,7 +16,7 @@ difficulty: 2
 activity: analyzing
 topics: [data-manipulation, get-ready, text-encoding]
 abstract: En esta lección aprenderás a crear un script de AutoHotkey que agilice la transcripción y el marcado de documentos históricos. Definirás hotkeys y hotstrings para insertar elementos TEI, expandir abreviaturas y abrir tus recursos de trabajo, y crearás funciones que etiqueten el texto seleccionado o conviertan un marcado sencillo en XML-TEI. Al terminar, sabrás además limitar los atajos a determinados programas con `HotIf`, construir una interfaz gráfica mínima para probarlos y compilar tu script como ejecutable portable.
-avatar_alt: Una ilustración de una clave ornamentada se encuentra colocada verticalmente entre dos letras que se asemejan a las iniciales 'A' y 'H'.
+avatar_alt: Una ilustración de una llave ornamentada situada verticalmente en un monograma con las iniciales 'A' y 'H'.
 doi: 10.46430/phes0072
 ---
 
