@@ -3,7 +3,7 @@ title: "Optimización del proceso de transcripción de documentos históricos co
 slug: optimizacion-transcripcion-con-autohotkey
 layout: lesson
 collection: lessons
-date: 2026-12-03
+date: 2026-12-04
 authors:
 - Miguel Antonio Di Novella
 reviewers:
@@ -19,6 +19,27 @@ abstract: En esta lección aprenderás a crear un script de AutoHotkey que agili
 avatar_alt: Una ilustración de una llave ornamentada situada verticalmente en un monograma con las iniciales 'A' y 'H'.
 doi: 10.46430/phes0072
 ---
+
+<div class="alert alert-info">
+  <h3>Contexto técnico de esta lección</h3>
+  <p><em>Este recuadro ofrece una visión general del contexto técnico de esta lección: el software y los datos que utiliza, el hardware y los servicios que requiere, así como los sistemas operativos en los que se ha probado.</em></p>
+  <dl>
+    <dt><b>Entornos informáticos compatibles:</b></dt>
+    <dd>Microsoft Windows 7 o superior.</dd>
+    <dt><b>Compatibilidad probada:</b></dt>
+    <dd>Microsoft Windows 10 y Windows 11.</dd>
+    <dt><b>Requisitos de hardware o recursos:</b></dt>
+    <dd>No se requiere hardware especializado.</dd>
+    <dt><b>Software y dependencias:</b></dt>
+    <dd>AutoHotkey (versión 2.0.29).</dd>
+    <dt><b>Datos:</b></dt>
+    <dd>No se requiere ningún conjunto de datos externo.</dd>
+    <dt><b>Servicios externos:</b></dt>
+    <dd>No se necesitan servicios externos.</dd>
+    <dt><b>Testing information:</b></dt>
+    <dd>Tested during peer review in [en septiembre de 2026]</dd>
+  </dl>
+</div>
 
 {% include toc.html %}
 
