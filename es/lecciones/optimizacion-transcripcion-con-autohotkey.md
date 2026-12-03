@@ -31,7 +31,7 @@ doi: 10.46430/phes0072
     <dt><b>Requisitos de hardware o recursos:</b></dt>
     <dd>No se requiere hardware especializado.</dd>
     <dt><b>Software y dependencias:</b></dt>
-    <dd>AutoHotkey (versión 2.0.29).</dd>
+    <dd markdown="span">AutoHotkey (versión 2.0.29)[^software].</dd>
     <dt><b>Datos:</b></dt>
     <dd>No se requiere ningún conjunto de datos externo.</dd>
     <dt><b>Servicios externos:</b></dt>
@@ -752,6 +752,7 @@ Nuestra recomendación final es que programes y hagas pruebas de forma constante
 
 ## Notas
 
+[^software]: Gray, Steve, Chris Mallett, AutoIt Team, et al. _AutoHotkey_ (versión 2.0.29) [Software Release]. GNU General Public License. 2026. SWHID: [swh:1:rel:a69fa2f57fae22591b403d829042f74195143eb7](https://archive.softwareheritage.org/swh:1:rel:a69fa2f57fae22591b403d829042f74195143eb7).
 [^1]: El texto de esta lección ha sido revisado con herramientas de IA generativa, en concreto, ChatGPT (modelo 5.6 Sol). Quiero agradecer a las revisoras Inmaculada Asensio y Alexandra Wingate sus valiosas aportaciones, así como a Nicolás Vaughan por su exhaustivo trabajo de revisión y su ayuda en la preparación de la lección. Finalmente, agradezco al equipo editorial de _Programming Historian en español_ por el acompañamiento en el proceso y, en particular, a Anisa Hawes y a Jennifer Isasi.
 [^2]: El tipo de letra no es la única barrera a la que nos enfrentamos desde la investigación: las digitalizaciones de los manuscritos no siempre son lo suficientemente fieles para poder aplicar estas herramientas que, además, en algunos casos, son de pago o están sujetas a límites de uso. Las alternativas de código abierto y gratuitas, por su parte, requieren ciertos conocimientos técnicos superiores a los necesarios para utilizar la herramienta aquí propuesta.
 [^3]: Fernando Campos Leza, "Introducción a AutoHotkey."
