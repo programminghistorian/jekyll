@@ -37,7 +37,7 @@ doi: 10.46430/phen0138
     <dt><b>External services:</b></dt>
     <dd>Data is downloaded from the End of Term Web Archive during the lesson.</dd>
     <dt><b>Testing information:</b></dt>
-    <dd>Tested during peer review in July 2026.<dd>
+    <dd>Tested during peer review in July 2026.</dd>
   </dl>
 </div>
 
