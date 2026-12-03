@@ -3,7 +3,7 @@ title: "Searching and Exploring the Archived Web with SolrWayback"
 slug: exploring-archived-web-solrwayback
 layout: lesson
 collection: lessons
-date: 2026-12-03
+date: 2026-12-04
 authors:
 - Victor Harbo Johnston
 reviewers:
@@ -22,7 +22,7 @@ doi: 10.46430/phen0138
 
 <div class="alert alert-info">
   <h3>Technical context for this lesson</h3>
-  <p><em>This box gives an at-a-glance overview of the technical context for this lesson: the software and data it uses, the hardware and services it needs, and the operating systems on which it was tested during peer review.</em></p>
+  <p><em>This box gives an at-a-glance overview of the technical context for this lesson: the software and data it uses, the hardware and services it needs, and the operating systems on which it has been tested.</em></p>
    <dl>
     <dt><b>Computing environments supported:</b></dt>
     <dd>Mac, Linux, Windows.</dd>
@@ -36,6 +36,8 @@ doi: 10.46430/phen0138
     <dd>WARC files downloaded from the End of Term Web Archive.</dd>
     <dt><b>External services:</b></dt>
     <dd>Data is downloaded from the End of Term Web Archive during the lesson.</dd>
+    <dt><b>Testing information:</b></dt>
+    <dd>Tested during peer review in July 2026.<dd>
   </dl>
 </div>
 
@@ -44,7 +46,7 @@ doi: 10.46430/phen0138
 
 ## Lesson Overview
 
-Sources from web archives are important for understanding the 1990s and subsequent decades. These sources are, however, difficult to access. This lesson introduces you to the software SolrWayback, which makes discovering sources in a web archive collection easier and more manageable. Imagine that you are researching a specific topic and want to incorporate sources from a web archive. SolrWayback provides search capabilities not found in other web archiving software. Searching a collection is the first step towards finding relevant sources.
+Sources from web archives are important for understanding the 1990s and subsequent decades. These sources are, however, difficult to access. This lesson introduces you to the software SolrWayback[^1], which makes discovering sources in a web archive collection easier and more manageable. Imagine that you are researching a specific topic and want to incorporate sources from a web archive. SolrWayback provides search capabilities not found in other web archiving software. Searching a collection is the first step towards finding relevant sources.
 
 By the end of this lesson, you will be able to:
 
@@ -83,11 +85,11 @@ The next four sections cover installing and launching the software, and loading 
 
 The World Wide Web has existed for more than 30 years, and during this period it has radically transformed how people communicate and interact with each other.
 
-The live web, however, is ephemeral, as web content is continually changed or removed, meaning that earlier versions are often no longer available. Much of the material that has appeared on the web is preserved by web archiving institutions. The archived web is an exceptionally rich primary source for investigating histories of the 1990s and 2000s, but historians have been reluctant to engage with this material.[^17] This lesson will introduce you to working with material from the archived web on your personal computer.
+The live web, however, is ephemeral, as web content is continually changed or removed, meaning that earlier versions are often no longer available. Much of the material that has appeared on the web is preserved by web archiving institutions. The archived web is an exceptionally rich primary source for investigating histories of the 1990s and 2000s, but historians have been reluctant to engage with this material.[^2] This lesson will introduce you to working with material from the archived web on your personal computer.
 
-When institutions such as the Internet Archive (IA), the Royal Danish Library (RDL) or the Bibliothèque nationale de France (BnF) archive the internet, they store the data in [WARC files](https://perma.cc/SJ9Y-VSWP). WARC files can be daunting to work with if you are unfamiliar with them, due to their technical nature and archival structure.[^1] Their primary objective is to ensure that the archived web can be saved for posterity and therefore prioritise effective long-term preservation above usability. This lesson teaches a method to unlock the potential of WARC files as a source for research. To do this, the lesson introduces the open-source software SolrWayback.
+When institutions such as the Internet Archive (IA), the Royal Danish Library (RDL) or the Bibliothèque nationale de France (BnF) archive the internet, they store the data in [WARC files](https://perma.cc/SJ9Y-VSWP). WARC files can be daunting to work with if you are unfamiliar with them, due to their technical nature and archival structure.[^3] Their primary objective is to ensure that the archived web can be saved for posterity and therefore prioritise effective long-term preservation above usability. This lesson teaches a method to unlock the potential of WARC files as a source for research. To do this, the lesson introduces the open-source software SolrWayback.
 
-[SolrWayback](https://doi.org/10.5281/zenodo.18314399) is an open-source search and discovery tool developed primarily by the Royal Danish Library and designed to make archived web content searchable and viewable in a single solution. Other tools for playback do exist, such as [pywb](https://perma.cc/3KW9-9YFX). However, no other tool currently provides the search and discovery possibilities that SolrWayback does. Through this software, you can search for individual words and phrases across your collection. You can also use it to identify the parts of a collection most relevant to your research. The software provides multiple ways to export subsets of the data for further analysis.[^2]
+[SolrWayback](https://doi.org/10.5281/zenodo.18314399) is an open-source search and discovery tool developed primarily by the Royal Danish Library and designed to make archived web content searchable and viewable in a single solution. Other tools for playback do exist, such as [pywb](https://perma.cc/3KW9-9YFX). However, no other tool currently provides the search and discovery possibilities that SolrWayback does. Through this software, you can search for individual words and phrases across your collection. You can also use it to identify the parts of a collection most relevant to your research. The software provides multiple ways to export subsets of the data for further analysis.[^4]
 
 ## Software Download
 
@@ -133,9 +135,9 @@ You have now started the application successfully and are ready to acquire the W
 
 ## Acquiring WARC Files
 
-In this lesson, you will work with WARC files from the End of Term Web Archive (EOTWA). This web archive collection originates from a collaborative initiative between the Library of Congress, the Internet Archive, the University of North Texas, the California Digital Library, and the U.S. Government Printing Office.
+In this lesson, you will work with WARC files from the End of Term Web Archive (EOTWA)[^5]. This web archive collection originates from a collaborative initiative between the Library of Congress, the Internet Archive, the University of North Texas, the California Digital Library, and the U.S. Government Printing Office.
 
-The collection preserves U.S. government websites at the end of presidential administrations.[^18] The EOTWA has done this systematically since 2008, with its collections growing exponentially with each election.
+The collection preserves U.S. government websites at the end of presidential administrations.[^6] The EOTWA has done this systematically since 2008, with its collections growing exponentially with each election.
 
 <div class="table-wrapper" markdown="block">
 
@@ -206,7 +208,7 @@ You are now ready to start exploring your collection and discover sources that c
 
 To analyse politicians' views on immigration, a starting point could be a simple search query for the word `immigration`. In your small subset of the overall collection, this query provides you with 233 results. If you click the top result coming from the URL `http://localhost:8080/solrwayback/services/web/20090514060646/http://bilirakis.house.gov/index.php?option=com_content&task=view&id=193&Itemid=132`, you are presented with a replayed version of the archived webpage.
 
-This webpage was harvested from Congressman Bilirakis' website on 14 May 2009. When you first view the archived page, it appears visually incomplete. To understand why, consider how the web, and by extension the archived web, is structured. The web is inherently fragmented, meaning that when you view a website, the text could be stored on one server and an image on another.[^3] 
+This webpage was harvested from Congressman Bilirakis' website on 14 May 2009. When you first view the archived page, it appears visually incomplete. To understand why, consider how the web, and by extension the archived web, is structured. The web is inherently fragmented, meaning that when you view a website, the text could be stored on one server and an image on another.[^7] 
 
 This fragmentation of source material also means that you cannot expect sources to be shown in a complete state in the lesson collection that you are working with here. Parts of the resources that are used to construct the webpage simply aren't available in the small subset of archived material used in this lesson. The replay would almost certainly be more complete with a larger portion of the EOTWA collection.  
 
@@ -285,11 +287,11 @@ Apply facets last, because changing the search box input resets the query and re
 
 Moving from search to reading and navigation of archived webpages can seem simple at first but there are some aspects of navigation that need to be addressed. Any result from a search can be clicked and will then open a playback version of the archived webpage in a new browser window. 
 
-When reading an archived webpage, keep the web's inherent media format in mind. Material from the archived web is sometimes referred to as reborn digital material to emphasise that the archived version may differ from the original live version (or born digital version) as a result of the processes of collection and preservation.[^5] 
+When reading an archived webpage, keep the web's inherent media format in mind. Material from the archived web is sometimes referred to as reborn digital material to emphasise that the archived version may differ from the original live version (or born digital version) as a result of the processes of collection and preservation.[^8] 
 
-The archived web (and the live web) is inherently fragmented. This fragmentation is important when investigating an archived webpage, as the page you are viewing is likely constructed from multiple resources, such as text, images and files. The resources making up a replayed page may have been harvested at different times and stitched together to appear as a coherent source.[^6] This is not a limitation specific to SolrWayback, but a general feature of systems that reconstruct and replay archived web pages. 
+The archived web (and the live web) is inherently fragmented. This fragmentation is important when investigating an archived webpage, as the page you are viewing is likely constructed from multiple resources, such as text, images and files. The resources making up a replayed page may have been harvested at different times and stitched together to appear as a coherent source.[^9] This is not a limitation specific to SolrWayback, but a general feature of systems that reconstruct and replay archived web pages. 
 
-The archived website can be navigated in the same manner as a live website. Live and archived versions of web material are strongly dependent on hyperlinks for navigation.[^7] 
+The archived website can be navigated in the same manner as a live website. Live and archived versions of web material are strongly dependent on hyperlinks for navigation.[^10] 
 
 Navigating the live web, however, differs in an important way from navigating archived links. In a web archive, clicking a link in an open document can shift the temporal context. These shifts are rarely made visible to users. Because browsing the live web is second nature, you likely click through multiple links each day without thinking about it. Clicking a link in SolrWayback’s playback view works in the same way, but you need to be aware that the temporal context may change without your knowledge. To illustrate this behaviour, consider the following example:
 
@@ -311,17 +313,17 @@ The toolbar provides a human-readable version of the harvest date and a quick ov
 
 {% include figure.html filename="en-or-exploring-archived-web-solrwayback-08.png" alt="Expanded SolrWayback playback toolbar showing the human-readable harvest date and a summary count of available page resources" caption="Figure 8. Toolbar content" %}
 
-Remember that this timestamp changes when you click a link, because each source was collected individually. This resembles traditional library frameworks, just as the searching capabilities above did.[^8]
+Remember that this timestamp changes when you click a link, because each source was collected individually. This resembles traditional library frameworks, just as the searching capabilities above did.[^11]
 
-When working with vast amounts of sources, which is often the case when working with the archived web, it is important to document your methodology and how you found the sources in the first place. This is true for all types of research, but researchers often forget to describe this important methodological part of doing research with born digital or reborn digital sources.[^9] 
+When working with vast amounts of sources, which is often the case when working with the archived web, it is important to document your methodology and how you found the sources in the first place. This is true for all types of research, but researchers often forget to describe this important methodological part of doing research with born digital or reborn digital sources.[^12] 
 
-SolrWayback includes a navigation tracking feature that records your actions as you use the software. This navigation history can then be downloaded and used to support a methodological argument, provide transparency about source discovery, or keep a personal record of the sources you have already investigated.[^10] The Navigation History button is available below the search box on the front page of the application; clicking it downloads a JSON file with your history.  
+SolrWayback includes a navigation tracking feature that records your actions as you use the software. This navigation history can then be downloaded and used to support a methodological argument, provide transparency about source discovery, or keep a personal record of the sources you have already investigated.[^13] The Navigation History button is available below the search box on the front page of the application; clicking it downloads a JSON file with your history.  
 
 {% include figure.html filename="en-or-exploring-archived-web-solrwayback-09.png" alt="The Navigation History download button located below the search box on the SolrWayback front page" caption="Figure 9. Button for downloading navigation history" %}
 
 ### Tools for Visualisation
 
-Collections of archived web material are often extremely large. Access to web archive collections should include tools that help researchers navigate large volumes of material.[^11] SolrWayback provides built-in tools for distant reading of archived web material. These tools can be found in the toolbox highlighted below.
+Collections of archived web material are often extremely large. Access to web archive collections should include tools that help researchers navigate large volumes of material.[^14] SolrWayback provides built-in tools for distant reading of archived web material. These tools can be found in the toolbox highlighted below.
 
 {% include figure.html filename="en-or-exploring-archived-web-solrwayback-10.png" alt="The toolbox icon button highlighted below the SolrWayback search bar" caption="Figure 10. Button for opening the toolbox" %}
 
@@ -345,7 +347,7 @@ This generates a wordcloud of the most frequently used terms across pages from t
 
 {% include figure.html filename="en-or-exploring-archived-web-solrwayback-12.png" alt="Word cloud visualisation showing the most frequently occurring terms across the house.gov domain, with larger words indicating higher frequency" caption="Figure 12. Example wordcloud of house.gov" %}
 
-The next tool, the `Link Graph` tool, is central if you want to understand or investigate the linked nature of the web. Network analysis can be used for exploring how parts of the collection refer to other parts. It is not, however, as accurate as link analysis of the live web.[^12] Please click the `Link Graph` tool at the top of the toolbox and then input `house.gov` into the input field. Make sure that link direction is set to outgoing before you click generate. 
+The next tool, the `Link Graph` tool, is central if you want to understand or investigate the linked nature of the web. Network analysis can be used for exploring how parts of the collection refer to other parts. It is not, however, as accurate as link analysis of the live web.[^15] Please click the `Link Graph` tool at the top of the toolbox and then input `house.gov` into the input field. Make sure that link direction is set to outgoing before you click generate. 
 
 {% include figure.html filename="en-or-exploring-archived-web-solrwayback-13.png" alt="Network graph showing outgoing links from house.gov to other domains, with nodes representing domains and edges representing hyperlinks" caption="Figure 13. Example linkgraph of house.gov" %}
 
@@ -369,7 +371,7 @@ The last tool in the toolbox is the `Ngram Netarchive` tool. You can use this to
 
 This type of visualisation investigates trends in usage of different words. Collections from web archives are very strictly bound to the collecting practices of holding institutions such as the Internet Archive or the Royal Danish Library. This means that spikes in these visualisations need to be treated with care, as they could just as easily reflect changes in collecting practices rather than actual changes in the prevalence of the term.
 
-The functionality of the toolbox can support you in initial distant readings of material in your collection. Overview tools, such as the ones introduced above, can be good entrypoints for getting to understand what is in a collection and explore which queries could be applied to find sources that are relevant for your research question. For further distant reading or quantitative approaches researchers often export data from SolrWayback.[^14] Data can be exported in many formats from the front page of the application.
+The functionality of the toolbox can support you in initial distant readings of material in your collection. Overview tools, such as the ones introduced above, can be good entrypoints for getting to understand what is in a collection and explore which queries could be applied to find sources that are relevant for your research question. For further distant reading or quantitative approaches researchers often export data from SolrWayback.[^16] Data can be exported in many formats from the front page of the application.
 
 ## Conclusion: A New World of Source Material Emerges
 
@@ -381,37 +383,39 @@ SolrWayback enables you to perform complex searches across archived web material
 
 SolrWayback also includes tools for the initial distant reading of archived web collections. This toolbox can provide a starting point for further computational analysis. Some of these tools are particularly useful when working with larger collections containing material captured at different times, as they can help you investigate changes over time. With these methods in hand, you are prepared to begin exploring larger collections of archived web material.
 
-## Software and Data References
-
-- Egense, T., Eskildsen, T., Lauridsen, J., O'Brien, B., Jackson, A., Bellony, L., Thøgersen, J., & Johnston, V. H. (2026). SolrWayback (Version 5.5.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.22768996](https://doi.org/10.5281/zenodo.22768996).
-- Alam, S., & Phillips, M. E. (2026). End of term datasets. End of Term Web Archive. [https://eotarchive.org/data/](https://eotarchive.org/data/).
-
 
 ## Endnotes
-[^1]: Emily Maemura, ‘All WARC and No Playback: The Materialities of Data-Centered Web Archives Research’, *Big Data & Society* 10, no. 1 (2023): 20539517231163172, [https://doi.org/10.1177/20539517231163172](https://doi.org/10.1177/20539517231163172); Nick Ruest et al., ‘Creating Order from the Mess: Web Archive Derivative Datasets and Notebooks’, *Archives and Records* 43, no. 3 (2022): 316–31, [https://doi.org/10.1080/23257962.2022.2100336](https://doi.org/10.1080/23257962.2022.2100336).
+[^1]: Egense, T., Eskildsen, T., Lauridsen, J., O'Brien, B., Jackson, A., Bellony, L., Thøgersen, J., & Johnston, V. H. (2026). SolrWayback (Version 5.5.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.22768996](https://doi.org/10.5281/zenodo.22768996).
 
-[^2]: Michael Kurzmeier, ‘Contextualizing and Unlocking Political Web Defacements for Research’, *Journal of Digital History*, no. preprint (2025).
+[^2]: Jane Winters, ‘Breaking in to the Mainstream: Demonstrating the Value of Internet (and Web) Histories’, *Internet Histories* 1 (2017): 173–79, [https://doi.org/10.1080/24701475.2017.1305713](https://doi.org/10.1080/24701475.2017.1305713).
 
-[^3]: Niels Brügger, *The Archived Web: Doing History in the Digital Age* (The MIT Press, 2018).
+[^3]: Emily Maemura, ‘All WARC and No Playback: The Materialities of Data-Centered Web Archives Research’, *Big Data & Society* 10, no. 1 (2023): 20539517231163172, [https://doi.org/10.1177/20539517231163172](https://doi.org/10.1177/20539517231163172); Nick Ruest et al., ‘Creating Order from the Mess: Web Archive Derivative Datasets and Notebooks’, *Archives and Records* 43, no. 3 (2022): 316–31, [https://doi.org/10.1080/23257962.2022.2100336](https://doi.org/10.1080/23257962.2022.2100336).
 
-[^5]: Brügger, *The Archived Web: Doing History in the Digital Age*, 22–23; Emily Maemura, ‘All WARC and No Playback: The Materialities of Data-Centered Web Archives Research’, 8.
+[^4]: Michael Kurzmeier, ‘Contextualizing and Unlocking Political Web Defacements for Research’, *Journal of Digital History*, no. preprint (2025).
 
-[^6]: John Berlin et al., ‘To Re-Experience the Web: A Framework for the Transformation and Replay of Archived Web Pages’, *ACM Trans. Web* 17, no. 4 (2023): 28:1–28:49, [https://doi.org/10.1145/3589206](https://doi.org/10.1145/3589206).
+[^5]: Alam, S., & Phillips, M. E. (2026). End of term datasets. End of Term Web Archive. [https://eotarchive.org/data/](https://eotarchive.org/data/).
 
-[^7]: Niels Brügger, *The Archived Web: Doing History in the Digital Age*, 28–30.
+[^6]: Tracey Seneca et al., ‘It Takes a Village to Save the Web’, *DttP: Documents to the People* 40, no. 1 (2012): 12–15.
 
-[^8]: Kieran Hegarty, ‘The Invention of the Archived Web: Tracing the Influence of Library Frameworks on Web Archiving Infrastructure’, *Internet Histories* 6, no. 4 (2022): 432–51, [https://doi.org/10.1080/24701475.2022.2103988](https://doi.org/10.1080/24701475.2022.2103988), 447.
+[^7]: Niels Brügger, *The Archived Web: Doing History in the Digital Age* (The MIT Press, 2018).
 
-[^9]: Lara Putnam, ‘The Transnational and the Text-Searchable: Digitized Sources and the Shadows They Cast’, *The American Historical Review* (Oxford) 121, no. 2 (2016): 377–402, [https://doi.org/10.1093/ahr/121.2.377](https://doi.org/10.1093/ahr/121.2.377); Helle Strandgaard Jensen, ‘Digital Archival Literacy for (All) Historians’, *Media History* 27, no. 2 (2021), [https://doi.org/10.1080/13688804.2020.1779047](https://doi.org/10.1080/13688804.2020.1779047).
+[^8]: Brügger, *The Archived Web: Doing History in the Digital Age*, 22–23; Emily Maemura, ‘All WARC and No Playback: The Materialities of Data-Centered Web Archives Research’, 8.
 
-[^10]: Victor Harbo Johnston, ‘Introducing Reproducible Navigation of a Web Archive: SolrWayback Navigation Tracker’, *Computational Humanities Research*, 13 April 2026, 1–8, [https://doi.org/10.1017/chr.2026.10030](https://doi.org/10.1017/chr.2026.10030).
+[^9]: John Berlin et al., ‘To Re-Experience the Web: A Framework for the Transformation and Replay of Archived Web Pages’, *ACM Trans. Web* 17, no. 4 (2023): 28:1–28:49, [https://doi.org/10.1145/3589206](https://doi.org/10.1145/3589206).
 
-[^11]: Ruest et al., ‘Creating Order from the Mess’; Helen Hockx-Yu, ‘Access and Scholarly Use of Web Archives’, *Alexandria: The Journal of National and International Library and Information Issues* 25, no. 1–2 (2014): 113–27, [https://doi.org/10.7227/ALX.0023](https://doi.org/10.7227/ALX.0023); Mark Bell et al., ‘Chapter 2: Web Archives and the Problem of Access: Prototyping a Researcher Dashboard for the UK Government Web Archive’, in *Archives, Access and Artificial Intelligence: Working with Born-Digital and Digitized Archival Collections*, ed. Lise Jaillant (Bielefeld University Press, 2022), [https:///doi.org/10.1515/9783839455845-003](https:///doi.org/10.1515/9783839455845-003).
+[^10]: Niels Brügger, *The Archived Web: Doing History in the Digital Age*, 28–30.
 
-[^12]: Niels Brügger, ‘Historical Network Analysis of the Web’, *Social Science Computer Review* (Los Angeles, CA) 31, no. 3 (2013): 306–21, [https://doi.org/10.1177/0894439312454267](https://doi.org/10.1177/0894439312454267).
+[^11]: Kieran Hegarty, ‘The Invention of the Archived Web: Tracing the Influence of Library Frameworks on Web Archiving Infrastructure’, *Internet Histories* 6, no. 4 (2022): 432–51, [https://doi.org/10.1080/24701475.2022.2103988](https://doi.org/10.1080/24701475.2022.2103988), 447.
 
-[^14]: Kurzmeier, ‘Contextualizing and Unlocking Political Web Defacements for Research’.
+[^12]: Lara Putnam, ‘The Transnational and the Text-Searchable: Digitized Sources and the Shadows They Cast’, *The American Historical Review* (Oxford) 121, no. 2 (2016): 377–402, [https://doi.org/10.1093/ahr/121.2.377](https://doi.org/10.1093/ahr/121.2.377); Helle Strandgaard Jensen, ‘Digital Archival Literacy for (All) Historians’, *Media History* 27, no. 2 (2021), [https://doi.org/10.1080/13688804.2020.1779047](https://doi.org/10.1080/13688804.2020.1779047).
 
-[^17]: Jane Winters, ‘Breaking in to the Mainstream: Demonstrating the Value of Internet (and Web) Histories’, *Internet Histories* 1 (2017): 173–79, [https://doi.org/10.1080/24701475.2017.1305713](https://doi.org/10.1080/24701475.2017.1305713).
+[^13]: Victor Harbo Johnston, ‘Introducing Reproducible Navigation of a Web Archive: SolrWayback Navigation Tracker’, *Computational Humanities Research*, 13 April 2026, 1–8, [https://doi.org/10.1017/chr.2026.10030](https://doi.org/10.1017/chr.2026.10030).
 
-[^18]: Tracey Seneca et al., ‘It Takes a Village to Save the Web’, *DttP: Documents to the People* 40, no. 1 (2012): 12–15.
+[^14]: Ruest et al., ‘Creating Order from the Mess’; Helen Hockx-Yu, ‘Access and Scholarly Use of Web Archives’, *Alexandria: The Journal of National and International Library and Information Issues* 25, no. 1–2 (2014): 113–27, [https://doi.org/10.7227/ALX.0023](https://doi.org/10.7227/ALX.0023); Mark Bell et al., ‘Chapter 2: Web Archives and the Problem of Access: Prototyping a Researcher Dashboard for the UK Government Web Archive’, in *Archives, Access and Artificial Intelligence: Working with Born-Digital and Digitized Archival Collections*, ed. Lise Jaillant (Bielefeld University Press, 2022), [https:///doi.org/10.1515/9783839455845-003](https:///doi.org/10.1515/9783839455845-003).
+
+[^15]: Niels Brügger, ‘Historical Network Analysis of the Web’, *Social Science Computer Review* (Los Angeles, CA) 31, no. 3 (2013): 306–21, [https://doi.org/10.1177/0894439312454267](https://doi.org/10.1177/0894439312454267).
+
+[^16]: Kurzmeier, ‘Contextualizing and Unlocking Political Web Defacements for Research’.
+
+
+
