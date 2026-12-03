@@ -29,13 +29,13 @@ doi: 10.46430/phes0072
     <dt><b>Compatibilidad probada:</b></dt>
     <dd>Microsoft Windows 10 y Windows 11.</dd>
     <dt><b>Requisitos de hardware o recursos:</b></dt>
-    <dd>No se requiere hardware especializado.</dd>
+    <dd>Ninguno.</dd>
     <dt><b>Software y dependencias:</b></dt>
     <dd markdown="span">AutoHotkey (versión 2.0.29)[^software].</dd>
     <dt><b>Datos:</b></dt>
-    <dd>No se requiere ningún conjunto de datos externo.</dd>
+    <dd>Ninguno.</dd>
     <dt><b>Servicios externos:</b></dt>
-    <dd>No se necesitan servicios externos.</dd>
+    <dd>Ninguno.</dd>
     <dt><b>Testing information:</b></dt>
     <dd>Tested during peer review in [en septiembre de 2026]</dd>
   </dl>
