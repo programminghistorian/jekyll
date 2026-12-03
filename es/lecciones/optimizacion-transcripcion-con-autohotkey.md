@@ -36,8 +36,8 @@ doi: 10.46430/phes0072
     <dd>Ninguno.</dd>
     <dt><b>Servicios externos:</b></dt>
     <dd>Ninguno.</dd>
-    <dt><b>Testing information:</b></dt>
-    <dd>Tested during peer review in [en septiembre de 2026]</dd>
+    <dt><b>Última prueba:</b></dt>
+    <dd>Durante la revisión por pares, en septiembre de 2026.</dd>
   </dl>
 </div>
 
@@ -737,7 +737,7 @@ Por ello, creemos que puede ser un recurso sumamente útil para quienes quieran 
 
 Te recomendamos explorar los repositorios de GitHub basados en AHK, ya que permiten imaginar flujos de trabajo mucho más complejos, especialmente aquellos que conectan con interfaces de programación de aplicaciones (API), herramientas de OCR o modelos de lenguaje de gran tamaño (LLM).
 
-Nuestra recomendación final es que programes y hagas pruebas de forma constante. De esa manera, podrás ampliar y mejorar tu script a medida que trabajes con tus propios materiales. Como has visto, AHK ofrece múltiples posibilidades y esa flexibilidad es una gran ventaja para quienes trabajamos en humanidades digitales: nuestras necesidades son diversas, nuestros corpus presentan problemas distintos y puede que lo que funcione para ti no lo haga para otra persona.
+Nuestra recomendación final es que programes y hagas pruebas de forma constante. De esa manera, podrás ampliar y mejorar tu script a medida que trabajes con tus propios materiales. Como has visto, AHK ofrece múltiples posibilidades y esa flexibilidad es una gran ventaja para quienes trabajamos en humanidades digitales: nuestras necesidades son diversas, nuestros corpus presentan problemas distintos y puede que lo que funcione para ti no lo haga para otra persona.[^11]
 
 ## Referencias
 
@@ -753,7 +753,7 @@ Nuestra recomendación final es que programes y hagas pruebas de forma constante
 ## Notas
 
 [^software]: Gray, Steve, Chris Mallett, AutoIt Team, et al. _AutoHotkey_ (versión 2.0.29) [Software Release]. GNU General Public License. 2026. SWHID: [swh:1:rel:a69fa2f57fae22591b403d829042f74195143eb7](https://archive.softwareheritage.org/swh:1:rel:a69fa2f57fae22591b403d829042f74195143eb7).
-[^1]: El texto de esta lección ha sido revisado con herramientas de IA generativa, en concreto, ChatGPT (modelo 5.6 Sol). Quiero agradecer a las revisoras Inmaculada Asensio y Alexandra Wingate sus valiosas aportaciones, así como a Nicolás Vaughan por su exhaustivo trabajo de revisión y su ayuda en la preparación de la lección. Finalmente, agradezco al equipo editorial de _Programming Historian en español_ por el acompañamiento en el proceso y, en particular, a Anisa Hawes y a Jennifer Isasi.
+[^1]: Quiero agradecer a las revisoras Inmaculada Asensio y Alexandra Wingate sus valiosas aportaciones, así como a Nicolás Vaughan por su exhaustivo trabajo de revisión y su ayuda en la preparación de la lección. Finalmente, agradezco al equipo editorial de _Programming Historian en español_ por el acompañamiento en el proceso y, en particular, a Anisa Hawes y a Jennifer Isasi.
 [^2]: El tipo de letra no es la única barrera a la que nos enfrentamos desde la investigación: las digitalizaciones de los manuscritos no siempre son lo suficientemente fieles para poder aplicar estas herramientas que, además, en algunos casos, son de pago o están sujetas a límites de uso. Las alternativas de código abierto y gratuitas, por su parte, requieren ciertos conocimientos técnicos superiores a los necesarios para utilizar la herramienta aquí propuesta.
 [^3]: Fernando Campos Leza, "Introducción a AutoHotkey."
 [^4]: Gimena del Río Riande, "Humanidades Digitales"; Gimena del Río Riande et al., "Minimal Computing 101."
@@ -763,3 +763,4 @@ Nuestra recomendación final es que programes y hagas pruebas de forma constante
 [^8]: TEI Consortium, _The TEI Guidelines_, [https://tei-c.org/release/doc/tei-p5-doc/es/html/ref-supplied.html](https://perma.cc/P8ZG-APEY). Traducción basada en la original y regularizada por el autor.
 [^9]: TEI Consortium, _The TEI Guidelines_, [https://tei-c.org/release/doc/tei-p5-doc/es/html/ref-ex.html](https://perma.cc/R2P4-T9TB). Véase un ejemplo de su uso en [https://tei-c.org/release/doc/tei-p5-doc/es/html/CO.html#COEDADD](https://perma.cc/M85C-R2D9).
 [^10]: Este fragmento corresponde a una estructura condicional (_if statement_, en inglés). La instrucción `if` permite comprobar si una condición se cumple; `else if` verifica una segunda condición cuando la primera no se cumple; `else`, por su parte, indica lo que debe ocurrir cuando no se cumple ninguna de las condiciones anteriores.
+[^11]: El autor de esta lección utilizó herramientas de IA generativa, en concreto, ChatGPT (modelo 5.6 Sol) para mejorar su texto.
