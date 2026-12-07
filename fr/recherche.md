@@ -24,6 +24,7 @@ L'équipe du projet et les membres de la communauté plus large qui la compose s
 
 ## Publications scientifiques
 
+* María José Afanador-Llach & Jairo Melo, &laquo;&nbsp;Infraestructuras globales y alfabetización metodológica en las humanidades digitales. El caso de The Programming Historian en español&nbsp;&raquo;, Quinto Sol 30, no. 2 (2026): 1–19.   [https://doi.org/10.19137/qs.v30i2.9731](https://doi.org/10.19137/qs.v30i2.9731).
 * Alexandre Wauthier, Daphné Mathelier, Matthias Gille Levenson & Marie Flesch, 'Programming Historian en français', _DEMC Journal_, n.1 (2026).  
 * Anisa Hawes & Riva Quiroga [“Writing about research methods: sharing failure to support success”](https://read.uolpress.co.uk/read/316fdea1-5051-4f50-8957-afbc51342998/section/27f2b82c-e89e-4b3a-b09d-09fda644b091#ch19), in [Reframing Failure in Digital Scholarship](https://doi.org/https://doi.org/10.63674/yrab7358), edité par Sichani, A., & Donnay, M., University of London Press, 2025.   
 * Riva Quiroga, Anisa Hawes, Anna-Maria Sichani & Charlotte Chevrie, “Sustainable Growth of Multilingual Open Publishing Projects: The Case of _Programming Historian_”, The Journal of Electronic Publishing 27, no. 1 (2024). [https://doi.org/10.3998/jep.5571](https://doi.org/10.3998/jep.5571).
@@ -52,6 +53,7 @@ L'équipe du projet et les membres de la communauté plus large qui la compose s
 
 ## Ateliers et évènements
 
+* Kirsty Edginton, Cait Peterson, Halie Kerns, Doreen Chen, Péter Király, Natalia Estrada, Alex Fenlon & Anisa Hawes, ENABLAR Project Talks, ARLIS UK & Ireland: the Art Libraries Society’s Professional Development Committee, [En ligne], (1 decembre 2026).  
 * Anisa Hawes, ['Remix and Reuse: Translation and Adaptation in the Community'](https://tinyurl.com/ph-remix-reuse-2026), _Programming Historian_ [En ligne], (22 octobre 2026).  
 * Jennifer Isasi, Alex Wermer-Colan, Laura Alice Chapot & Caio Mello, ‘Translating Digital Humanities Methods: Approaches from the Programming Historian’, ADHO, Daejeon, Corée du Sud, (27 juillet 2026).
 * Halie Kerns, Arnoud Wils & Anisa Hawes, [‘Mapping Connections in Library Collections: Visualising Catalogue Metadata’](https://tinyurl.com/library-networks), ENABling Library and Archive participation in digital Research co-learning communities (ENABLAR) [En ligne], (16 juillet 2026). 
@@ -121,6 +123,7 @@ L'équipe du projet et les membres de la communauté plus large qui la compose s
 
 ## Posters, présentations et conférences invitées
 
+* Melvin Hersent & Daphné Mathelier, &laquo;&nbsp;[_Programming Historian en français_: des leçons en libre accès, évaluées par les pairs, pour se former aux méthodes et outils numériques de la recherche en SHS](https://doi.org/10.34847/NKL.DE64HCQB)&nbsp;&raquo;, Journées #DHNORD 2026, Maison Européenne des Sciences Humaines et Sociales, Lille, France, (18 novembre 2026).  
 * Alexandre Wauthier & Marie Flesch, "[_Programming Historian en français_ : les valeurs de la science ouverte au service de la formation en humanités numériques](https://alexandrewa.github.io/LibreABC-PH-2025/)", Journée des logiciels libres en Archives, Bibliothèques et Centres de documentation ([LibreABC](https://libreabc.ch/)), Musée d'ethnographie de Genève, Suisse, (9 septembre 2025).   
 * Marie Flesch, "Reproducibility in the teaching of digital humanities: Lessons from _Programming Historian_", [ReproducibiliTea in the HumaniTeas](https://perma.cc/F7RT-G8WF), University of Cologne, Allemagne, (23 juin 2025).
 * Riva Quiroga, "Métodos digitales en humanidades: una guía para investigar y aprender con _Programming Historian_", Instituto de Historia, PUCV, Viña del Mar, Chili, (2 octobre 2024).
