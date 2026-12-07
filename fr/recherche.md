@@ -123,7 +123,7 @@ L'équipe du projet et les membres de la communauté plus large qui la compose s
 
 ## Posters, présentations et conférences invitées
 
-* Melvin Hersent & Daphné Mathelier, &laquo;&nbsp;_Programming Historian en français_: des leçons en libre accès, évaluées par les pairs, pour se former aux méthodes et outils numériques de la recherche en SHS&nbsp;&raquo;, Journées #DHNORD 2026, Maison Européenne des Sciences Humaines et Sociales, Lille, France, (18 novembre 2026).  
+* Melvin Hersent & Daphné Mathelier, &laquo;&nbsp;[_Programming Historian en français_: des leçons en libre accès, évaluées par les pairs, pour se former aux méthodes et outils numériques de la recherche en SHS](https://doi.org/10.34847/NKL.DE64HCQB)&nbsp;&raquo;, Journées #DHNORD 2026, Maison Européenne des Sciences Humaines et Sociales, Lille, France, (18 novembre 2026).  
 * Alexandre Wauthier & Marie Flesch, "[_Programming Historian en français_ : les valeurs de la science ouverte au service de la formation en humanités numériques](https://alexandrewa.github.io/LibreABC-PH-2025/)", Journée des logiciels libres en Archives, Bibliothèques et Centres de documentation ([LibreABC](https://libreabc.ch/)), Musée d'ethnographie de Genève, Suisse, (9 septembre 2025).   
 * Marie Flesch, "Reproducibility in the teaching of digital humanities: Lessons from _Programming Historian_", [ReproducibiliTea in the HumaniTeas](https://perma.cc/F7RT-G8WF), University of Cologne, Allemagne, (23 juin 2025).
 * Riva Quiroga, "Métodos digitales en humanidades: una guía para investigar y aprender con _Programming Historian_", Instituto de Historia, PUCV, Viña del Mar, Chili, (2 octobre 2024).
