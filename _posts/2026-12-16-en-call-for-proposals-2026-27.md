@@ -17,7 +17,7 @@ The [English-language edition of _Programming Historian_](/en/lessons/) seeks pr
 
 A _Programming Historian_ lesson is a learn-by-doing resource that empowers readers to develop new, practical knowledge of a computational methodology or digital tool. Our aim is for readers to be able to apply what they learn to acquire, transform, analyse, visualise, or sustain data in their own research.
 
-Successful lessons centre real datasets and sample code that readers can handle and experiment with. These elements are supported by reflections on methodological decision-making as well as considerations of adaptations to methods or alternative tool options – this is what makes a Programming Historian lesson distinct from software documentation.We also value and prioritise, wherever possible, the use of open-source software, open data, and minimal computing. 
+Successful lessons centre real datasets and sample code that readers can handle and experiment with. These elements are supported by reflections on methodological decision-making as well as considerations of adaptations to methods or alternative tool options – this is what makes a _Programming Historian_ lesson distinct from software documentation. We also value and prioritise, wherever possible, the use of open-source software, open data, and minimal computing. 
 
 Our lessons are aimed at humanities and social science practitioners, but are also read by self-learners with other interests. We encourage our authors to write as though they are explaining their method to a colleague or peer, to make lessons as accessible as possible.
 
@@ -62,9 +62,11 @@ From the French edition:
 
 If you have an idea, please send us a proposal by **31 January 2027**. 
 
-Our editorial team will review all proposals and respond **by the end of February 2027**. Proposals are considered on the basis of how well they serve the needs of the community, and whether they support our journal’s ambitions of openness, global access, multilingualism and sustainability. Authors whose proposals are selected will be invited to submit a first full draft of their lesson **within 30 days** of notification. **Submissions should not exceed 8,000 words (including code)**.
-
 >We are committed to diversity and equal access in the digital humanities, we encourage proposals from women, members of marginalised groups, LGBTQ+ people, and people from the Global South.
+
+Our editorial team will review all proposals and respond **by the end of February 2027**. Proposals are considered on the basis of how well they serve the needs of the community, and whether they support our journal’s ambitions of openness, global access, multilingualism and sustainability. 
+
+Authors whose proposals are selected will be invited to submit a first full draft of their lesson **within 30 days** of notification. **Submissions should not exceed 8,000 words (including code)**.
 
 ## Questions
 
