@@ -73,7 +73,7 @@ Actualmente existen numerosos sitios web donde es posible localizar colecciones 
 | Europeana | Europeana IIIF APIs | [https://pro.europeana.eu/page/iiif](https://pro.europeana.eu/page/iiif) |
 | History Trust of South Australia | Learn section | [https://history.sa.gov.au/](https://history.sa.gov.au/) |
 | National Library of Netherlands | KB Lab | [https://lab.kb.nl/](https://lab.kb.nl/) |
-| National Library of Scotland | Data Foundry | [https://data.nls.uk/](https://data.nls.uk/) |
+| National Library of Scotland | Data Foundry | [https://data.nls.uk/](https://web.archive.org/web/20261019175310/https://data.nls.uk/) |
 | Library of Congress | LC Labs | [https://labs.loc.gov/data-for-exploration](https://labs.loc.gov/data-for-exploration) |
 | Österreichische Nationalbibliothek | ONB Labs |[https://labs.onb.ac.at/en/](https://labs.onb.ac.at/en/)|
 | Staatsbibliothek zu Berlin | SBB Labs | [https://lab.sbb.berlin/](https://lab.sbb.berlin/)|
@@ -86,7 +86,7 @@ Las instituciones GLAM publican colecciones digitales en diferentes formatos. Tr
 
 ## Extracción y visualización de datos
 
-Para este ejemplo vamos a utilizar la colección [Moving Image Archive](https://data.nls.uk/data/metadata-collections/moving-image-archive/) proporcionada por el [Data Foundry de la Biblioteca Nacional de Escocia](https://data.nls.uk/), publicada bajo dominio público y que contiene alrededor de 6.000 registros descritos con el estándar [MARC 21 XML](https://www.loc.gov/standards/marcxml/). Esta colección contiene información sobre imágenes en movimiento como vídeos, películas y documentales, que están relacionadas con Escocia y que fueron creadas por aficionados o profesionales. Este ejemplo está disponible en [Zenodo](https://zenodo.org/record/5340157) y puede ser ejecutado en [MyBinder](https://mybinder.org/v2/zenodo/10.5281/zenodo.5340157/).
+Para este ejemplo vamos a utilizar la colección [Moving Image Archive](https://web.archive.org/web/20260825072523/https://data.nls.uk/data/metadata-collections/moving-image-archive/) proporcionada por el [Data Foundry de la Biblioteca Nacional de Escocia](https://web.archive.org/web/20261019175310/https://data.nls.uk/), publicada bajo dominio público y que contiene alrededor de 6.000 registros descritos con el estándar [MARC 21 XML](https://www.loc.gov/standards/marcxml/). Esta colección contiene información sobre imágenes en movimiento como vídeos, películas y documentales, que están relacionadas con Escocia y que fueron creadas por aficionados o profesionales. Este ejemplo está disponible en [Zenodo](https://zenodo.org/record/5340157) y puede ser ejecutado en [MyBinder](https://mybinder.org/v2/zenodo/10.5281/zenodo.5340157/).
 
 Para poder procesar de forma sencilla la colección digital vamos a cambiar de MARCXML a un formato más sencillo de manipular como el [CSV](https://es.wikipedia.org/wiki/Valores_separados_por_comas). Posteriormente, haciendo uso de varias librerías, es posible identificar y obtener un listado de los temas, favoreciendo así el descubrimiento de nuevo conocimiento.
 
