@@ -15,7 +15,7 @@ The [English-language edition of _Programming Historian_](/en/lessons/) seeks pr
 
 ## What is a _Programming Historian_ lesson?
 
-A _Programming Historian_ lesson is a learn-by-doing resource that empowers readers to develop new, practical knowledge of a computational methodology or digital tool. Our aim is for readers to be able to apply what they learn to acquire, transform, analyse, visualise, or sustain data in their own research.
+A _Programming Historian_ lesson is a learn-by-doing resource that empowers readers to develop new, practical knowledge of a computational methodology or digital tool. Our aim is for readers to be able to apply what they learn to acquire, transform, analyse, visualise, or sustain data in their own work or research.
 
 Successful lessons centre real datasets and sample code that readers can handle and experiment with. These elements are supported by reflections on methodological decision-making as well as considerations of adaptations to methods or alternative tool options – this is what makes a _Programming Historian_ lesson distinct from software documentation. We also value and prioritise, wherever possible, the use of open-source software, open data, and minimal computing. 
 
@@ -23,13 +23,13 @@ Our lessons are aimed at humanities and social science practitioners, but are al
 
 ## What are the benefits of writing a _Programming Historian_ lesson?
 
-Our lessons support readers who want to learn new skills, but the act of writing is also beneficial to authors. Writing to explain a methodology or tool to others deepens your own understanding and knowledge. It empowers your development as a critical, intentional and considered researcher, and is an opportunity to hone your technical writing skills. We encourage you to write about a method or tool and dataset that you know well, and that you have applied, adapted or advanced in your own research.
+Our lessons support readers who want to learn new skills, but the act of writing is also beneficial to authors. Writing to explain a methodology or tool to others deepens your own understanding and knowledge. It empowers your development as a critical, intentional and considered practitioner, and is an opportunity to hone your technical writing skills. We encourage you to write about a method or tool and dataset that you know well, and that you have applied, adapted or advanced in your own work or research.
 
 ## How to Submit a Proposal
 
 We’ve set up a [Google Form](https://tinyurl.com/open-call-2026-form) which you can submit directly online. There’s also a [plain-text version](/assets/forms/Lesson.Query.Form.txt) which you can [send to us by email](admin@programminghistorian.org), if you prefer.
 
-_If you’re proposing an original lesson_, there is space for you to tell us about the research use case you’d like to centre within your lesson, and for you to explain how you came to use this method or tool as part of your work within the humanities.
+_If you’re proposing an original lesson_, there is space for you to tell us about the use case you’d like to centre within your lesson, and for you to explain how you came to use this method or tool as part of your work within the humanities.
 
 Our questions encourage you to think carefully about how your choices of software, programming languages, and datasets can support our commitment to openness.
 
@@ -37,7 +37,7 @@ We will also ask you to outline any technical prerequisites and potential limita
 
 It is important to us that our lessons can be translated for use in diverse linguistic contexts, so we’ll ask you to consider how your workflow, method or tool could be applied or adapted for use with data in languages beyond English.
 
-_If you’re proposing a translation_, the form provides an opportunity for you to think about how you could adapt or localise the research use case centred by the original lesson for an English-language readership. We’ll also ask you to share a short translation sample.
+_If you’re proposing a translation_, the form provides an opportunity for you to think about how you could adapt or localise the use case centred by the original lesson for an English-language readership. We’ll also ask you to share a short translation sample.
 
 At the end of the form, you are invited to provide links to sample code or to a rough draft of your lesson.
 
