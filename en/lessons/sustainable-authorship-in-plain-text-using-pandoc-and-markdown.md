@@ -713,7 +713,7 @@ include: [prose.io](http://prose.io),
 [Draft](http://www.draftin.com), and
 [StackEdit](https://stackedit.io).
 
-But the ecosystem is not limited to editors. [Gitit](http://gitit.net/)
+But the ecosystem is not limited to editors. [Gitit](https://jgm.github.io/gitit/)
 and [Ikiwiki](https://github.com/dubiousjim/pandoc-iki) support
 authoring in Markdown with Pandoc as parser. To this list we may a range
 of tools that generate fast, static webpages,
