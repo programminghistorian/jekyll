@@ -45,7 +45,7 @@ Use these questions to structure your answer:
 3. Please share some insights into how you came to use this method or tool as part of your work within the humanities:  
 [100-300 words]
 
-4. Please tell us about the research case study you propose centring within your lesson.
+4. Please tell us about the case study you propose centring within your lesson.
 - Successful lessons centre real datasets and sample code that readers can handle and experiment with.
 [100-300 words]
 
@@ -58,7 +58,7 @@ Use these questions to structure your answer:
 [100-300 words]
 
 6. Please provide us with some information about how your method or tool could be applied or adapted for use in languages other than English:
-- We have a strong preference for methodologies and tools that can be used in multilingual research-contexts.  
+- We have a strong preference for methodologies and tools that can be used in multilingual contexts.  
 [100-300 words]
 
 7. Please outline any technical prerequisites and potential limitations of access to using this method or tool:
@@ -92,7 +92,7 @@ c). Please share a link to the lesson you want to translate:
 3. Please share some insights into how you came to use this method or tool as part of your work within the humanities:
 [100-300 words]
 
-4. Please tell us how you plan to adapt or localise the research case study centred by the original lesson for an English-language readership.
+4. Please tell us how you plan to adapt or localise the case study centred by the original lesson for an English-language readership.
 - Successful lessons centre real datasets and sample code that readers can handle and experiment with.
 [100-300 words]
 
