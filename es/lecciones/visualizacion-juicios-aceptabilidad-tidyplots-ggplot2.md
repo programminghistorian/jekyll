@@ -25,7 +25,7 @@ doi: 10.46430/phes0073
   <p><em>Este recuadro ofrece una visión general del contexto técnico de esta lección: el software y los datos que utiliza, el hardware y los servicios que requiere, así como los sistemas operativos en los que se ha probado.</em></p>
   <dl>
     <dt><b>Entornos informáticos compatibles:</b></dt>
-    <dd>Mac.</dd>
+    <dd>Mac, Windows, Linux.</dd>
     <dt><b>Compatibilidad probada:</b></dt>
     <dd>macOS Ventura (versión 13).</dd>
     <dt><b>Requisitos de hardware o recursos:</b></dt>
@@ -33,7 +33,7 @@ doi: 10.46430/phes0073
     <dt><b>Software y dependencias:</b></dt>
     <dd markdown="span">R 4.5.3, RStudio 2026.01.1+403, tidyverse 2.0.0, tidyplots 0.3.1[^software1], ggplot2 versión 4.0.1[^software2], ordinal 2023.12-4.</dd>
     <dt><b>Datos:</b></dt>
-    <dd markdown="span">CSV recogidos por la autora[^data], disponible en GitHub.</dd>
+    <dd markdown="span">Datos recogidos por la autora[^data]</dd>
     <dt><b>Servicios externos:</b></dt>
     <dd>Ninguno.</dd>
     <dt><b>Última prueba:</b></dt>
@@ -678,7 +678,7 @@ Del mismo modo, los diagramas de dispersión con líneas de tendencia (Figura 8)
 - Barr, Dale J., Roger Levy, Christoph Scheepers, and Harry J. Tily. "Random Effects Structure for Confirmatory Hypothesis Testing: Keep it Maximal." *Journal of Memory and Language* 68, no. 3 (2013): 255-278. [https://doi.org/10.1016/j.jml.2012.11.001](https://doi.org/10.1016/j.jml.2012.11.001).
 - Brehm, Laurel, and Phillip M. Alday. "Contrast Coding Choices in a Decade of Mixed Models." *Journal of Memory and Language* 125 (2022): 104334. [https://doi.org/10.1016/j.jml.2022.104334](https://doi.org/10.1016/j.jml.2022.104334).
 - Bross, Fabian. Acceptability Ratings in Linguistics: A Practical Guide to Grammaticality Judgments, Data Collection, and Statistical Analysis. Version 1.0. Mimeo, 2019. [www.fabianbross.de/acceptabilityratings.pdf](https://perma.cc/8YH4-CSEP)
-- Dominiccini, Eduardo. "Las Intuiciones y la Aceptabilidad en la Interfaz Semántica-Pragmática." *Saga. Revista de Letras* 7 (2017): 148-184. [https://doi.org/10.35305/sa.vi7.208](https://doi.org/10.35305/sa.vi7.208).
+- Dominiccini, Eduardo. "Las Intuiciones y la Aceptabilidad en la Interfaz Semántica-Pragmática." *Saga. Revista de Letras* 7 (2017): 148-184. [https://doi.org/10.35305/sa.vi7.208](https://perma.cc/N4QS-JW6N).
 - Engler, Jan Broder. "Tidyplots Empowers Life Scientists with Easy Code‐based Data Visualization." *Imeta* 4, no. 2 (2025): e70018. [https://doi.org/10.1002/imt2.70018](https://doi.org/10.1002/imt2.70018).
 - Formoso, Jesica. "Modelos Mixtos de Enlace Acumulativo (CLMM): Un Tutorial Paso a Paso en R". Zenodo, (2026, April 7). [https://doi.org/10.5281/zenodo.19445681](https://doi.org/10.5281/zenodo.19445681).
 - García Mayo, María del Pilar. "Age, Length of Exposure and Grammaticality Judgements in the Acquisition of English as a Foreign Language." In *Age and the Acquisition of English as a Foreign Language*, edited by María del Pilar García Mayo and María Luisa García Lecumberri, 94–115. Clevedon: Multilingual Matters, 2003.
