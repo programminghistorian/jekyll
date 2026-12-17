@@ -33,8 +33,10 @@ doi: 10.46430/phes0017
 
 {% include toc.html %}
 
-
-
+>  <div class="alert alert-warning">
+> <p>Desde que se publicó esta lección, el Powerhouse Museum ha cambiado de nombre y de página web. Como consecuencia, las URL de los objetos del conjunto de datos (por ejemplo, <code>http://www.powerhousemuseum.com/collection/database/?irn=331336</code>) ahora redirigen a la página de inicio del museo, en lugar de al objeto. Ahora los objetos se pueden encontrar en direcciones del tipo <code>https://collection.powerhouse.com.au/object/331336</code>. El número de objeto es el mismo, pero la dirección web que lo precede ha cambiado: el número que en la antigua URL iba después de <code>?irn=</code> ahora va después de <code>/object/</code> en la nueva. Los lectores pueden actualizar los enlaces en OpenRefine seleccionando <em>Edit cells (Editar celdas)</em> > <em>Transform (Transformar)</em> en la columna de la URL y, a continuación, introduciendo <code>"https://collection.powerhouse.com.au/object/" + value.split("irn=")[1]</code>. De este modo, se conservará el número de objeto de cada una de las antiguas URL y se añadirá al final de la nueva dirección.</p>
+> diciembre de 2026.
+> </div>
 
 
 ## Objetivos de la lección
