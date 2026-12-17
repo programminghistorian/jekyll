@@ -27,7 +27,7 @@ doi: 10.46430/phes0073
     <dt><b>Entornos informáticos compatibles:</b></dt>
     <dd>Mac, Windows, Linux.</dd>
     <dt><b>Compatibilidad probada:</b></dt>
-    <dd>macOS Ventura (versión 13).</dd>
+    <dd>macOS Ventura versión 13 o posterior.</dd>
     <dt><b>Requisitos de hardware o recursos:</b></dt>
     <dd>4–8 GB de RAM, ~300 de MB libres en disco.</dd>
     <dt><b>Software y dependencias:</b></dt>
