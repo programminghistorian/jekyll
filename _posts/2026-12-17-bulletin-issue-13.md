@@ -63,6 +63,12 @@ Our lessons support readers who want to learn new skills, but the act of writing
 
 ## New Lessons
 
+- Zuzana Nadova  
+[Visualización de juicios de aceptabilidad con tidyplots y ggplot2: gráficos rápidos e interpretables para la adquisición de segundas lenguas](https://doi.org/10.46430/phes0073)
+
+  - Esta lección muestra cómo utilizar los paquetes `tidyplots` y `ggplot2` de R para visualizar de forma clara y reproducible datos lingüísticos recogidos mediante tareas de juicios de aceptabilidad, habituales en la investigación sobre la adquisición de segundas lenguas. La lección muestra a los lectores, paso a paso, cómo crear diagramas de dispersión, gráficos de barras, diagramas de caja, gráficos de violín y gráficos facetados con `tidyplots`, ejemplifica casos de visualización de datos en los que conviene complementar `tidyplots` con `ggplot2` y ofrece un ejemplo de análisis de juicios de aceptabilidad mediante modelos mixtos de enlace acumulativo.
+
+
 - Miguel Antonio Di Novella   
 [Optimización del proceso de transcripción de documentos históricos con AutoHotkey – abreviaturas, preetiquetado y revisión asistida](https://doi.org/10.46430/phes0072)
 
@@ -88,7 +94,7 @@ Our lessons support readers who want to learn new skills, but the act of writing
 
 ## Sharing our work on ENABLAR
 
-Earlier this month, our Publishing Manager joined members of the cohort to present the ENABLAR project at [ARLIS UK & Ireland: the Art Libraries Society](https://arlis.net/)’s Professional Development Committee's monthly meet-up, giving members of the ARLIS community a chance to learn about the lessons. 
+Earlier this month, our Publishing Manager joined members of the cohort to present the ENABLAR project at [ARLIS UK & Ireland's Art Libraries Society](https://arlis.net/) Professional Development Committee monthly meet-up, giving members of the ARLIS community a chance to learn about the lessons. 
 
 On **13 January 2027**, we'll be sharing the work with [Jisc’s Digital research community (DRC) group](https://research.jiscinvolve.org/wp/events/). [Join us](https://teams.microsoft.com/meet/3551401651568668?p=Mg2wcd5IGom9pxOvGt) to hear more about the project and its outcomes, including what we learned about co-production across disciplines, and what this means for developing digital research skills in libraries and archives. 
 
@@ -100,9 +106,9 @@ Our workshop materials, slides and guidance on adapting lessons for CPD are open
 
 **Grateful thanks to our whole community of Institutional Partners**. Their continued support sustains and empowers our work.
 
-Thank you to those partners who have renewed their membership this quarter: [Corporation for Digital Scholarship](https://digitalscholar.org/) and [University of Southampton](https://www.southampton.ac.uk/) at our Gold Tier; [MIT Libraries](https://libraries.mit.edu/), [Georg-August-Universität Göttingen](https://www.uni-goettingen.de/), and [University of Exeter Library](https://www.exeter.ac.uk/departments/library/) at Silver Tier.
+Thank you to those partners who have renewed their membership this quarter: [Corporation for Digital Scholarship](https://digitalscholar.org/) and [University of Southampton](https://www.southampton.ac.uk/) at our Gold Tier; [MIT Libraries](https://libraries.mit.edu/), [Georg-August-Universität Göttingen](https://www.uni-goettingen.de/), [University of Exeter Library](https://www.exeter.ac.uk/departments/library/), and [Universiteitsbibliotheek Tilburg University](https://www.tilburguniversity.edu/) at Silver Tier.
 
-As a Diamond Open Access publisher, we rely on partnerships to maintain and develop our multilingual portfolio of journals. Our success through 2026 and beyond depends upon the ongoing support of our community. If you’d like to learn more about joining our Institutional Partnership Programme, please [get in touch with our Publishing Manager](mailto:admin@programminghistorian.org).
+As a Diamond Open Access publisher, we rely on partnerships to maintain and develop our multilingual portfolio of journals. Our success into 2027 and beyond depends upon the ongoing support of our community. If you’d like to learn more about joining our Institutional Partnership Programme, please [get in touch with our Publishing Manager](mailto:admin@programminghistorian.org).
 
 We are delighted to be among publishers working together as part of the newly-launched [Open Journals Collective](https://www.openjournalscollective.org/) to sustain our Diamond model, and guarantee our content remains available at no cost to authors or readers. [Find out more, and join the movement](https://www.openjournalscollective.org/index/#how-it-works).
 
