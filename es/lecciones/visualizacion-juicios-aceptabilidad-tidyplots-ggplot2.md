@@ -122,7 +122,7 @@ El conjunto de datos contiene las siguientes variables:
 El primer paso es instalar y cargar los paquetes necesarios. Si es la primera vez que los usas, instálalos con `install.packages()`:
 
 ```r
-install.packages(c("tidyverse", "tidyplots", "ordinal", "emmeans"))
+install.packages(c("tidyverse", "tidyplots"))
 ```
 
 A continuación, carga los paquetes:
