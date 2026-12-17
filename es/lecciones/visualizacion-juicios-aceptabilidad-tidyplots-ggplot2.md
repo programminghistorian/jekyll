@@ -31,7 +31,7 @@ doi: 10.46430/phes0073
     <dt><b>Requisitos de hardware o recursos:</b></dt>
     <dd>4–8 GB de RAM, ~300 de MB libres en disco.</dd>
     <dt><b>Software y dependencias:</b></dt>
-    <dd markdown="span">R 4.5.3, RStudio 2026.01.1+403, tidyverse 2.0.0, tidyplots 0.3.1[^software1], ggplot2 versión 4.0.1[^software2], ordinal 2023.12-4.</dd>
+    <dd markdown="span">R 4.5.3, RStudio 2026.01.1+403, tidyplots 0.3.1[^software1], ggplot2 versión 4.0.1[^software2].</dd>
     <dt><b>Datos:</b></dt>
     <dd markdown="span">Datos recogidos por la autora[^data]</dd>
     <dt><b>Servicios externos:</b></dt>
