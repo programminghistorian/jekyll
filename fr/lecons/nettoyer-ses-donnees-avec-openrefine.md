@@ -34,7 +34,10 @@ doi: 10.46430/phfr0004
 
 {% include toc.html %}
 
-
+> <div class="alert alert-warning">
+> <p>Depuis la publication de cette leçon, le Powerhouse Museum a changé de nom et de site web. Par conséquent, les URL des objets figurant dans le jeu de données (par exemple, <code>http://www.powerhousemuseum.com/collection/database/?irn=331336</code>) redirigent désormais vers la page d’accueil du musée, et non plus vers l’objet. Les objets sont désormais accessibles via des URL de la forme <code>https://collection.powerhouse.com.au/object/331336</code>. Le numéro d’objet reste le même, mais l’adresse web qui le précède a changé : le numéro qui suivait <code>?irn=</code> dans l’ancienne URL suit désormais <code>/object/</code> dans la nouvelle. Les lecteurs peuvent mettre à jour les liens dans OpenRefine en sélectionnant <em>Edit Cells (Modifier les cellules)</em> > <em>Transform (Transformer)</em> sur la colonne URL, puis en saisissant <code>"https://collection.powerhouse.com.au/object/" + value.split("irn=")[1]</code>. Cela permettra de conserver le numéro d’objet de chacune des anciennes URL et de l’ajouter à la fin de la nouvelle adresse.</p>
+> décembre 2026.
+> </div>
 
 
 ## Objectifs du cours
