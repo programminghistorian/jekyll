@@ -524,15 +524,7 @@ following:
     ---
 ```
 
-[^ft-1]: Note that YAML often replicates some, although not all, of the
-  command line argument (flag) functionality.  For example, font styles could
-be passed to Pandoc in the form of `pandoc main.md --mainfont=times -o
-target.pdf`. However, we prefer to use the YAML header options whenever
-possible, since it makes our command line incantations easier to type and to
-remember. Using a version control tool such as Git will preserve your YAML
-changes, where what you type in the terminal is rather more ephemeral. Consult
-the Templates section in the Pandoc manual (`man pandoc`) for the list of
-available YAML variables.
+[^ft-1]: Note that YAML often replicates some, although not all, of the command line argument (flag) functionality.  For example, font styles could be passed to Pandoc in the form of `pandoc main.md --mainfont=times -o target.pdf`. However, we prefer to use the YAML header options whenever possible, since it makes our command line incantations easier to type and to remember. Using a version control tool such as Git will preserve your YAML changes, where what you type in the terminal is rather more ephemeral. Consult the Templates section in the Pandoc manual (`man pandoc`) for the list of available YAML variables.
 
 ## Working with Bibliographies
 
@@ -713,7 +705,7 @@ include: [prose.io](http://prose.io),
 [Draft](http://www.draftin.com), and
 [StackEdit](https://stackedit.io).
 
-But the ecosystem is not limited to editors. [Gitit](http://gitit.net/)
+But the ecosystem is not limited to editors. [Gitit](https://jgm.github.io/gitit/)
 and [Ikiwiki](https://github.com/dubiousjim/pandoc-iki) support
 authoring in Markdown with Pandoc as parser. To this list we may a range
 of tools that generate fast, static webpages,

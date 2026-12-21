@@ -285,7 +285,7 @@ expression et remplacez-la par exactement la même phrase, mais avec "\\t" au
 début de la chaîne de caractères (`\t` représentant un caractère de
 tabulation) :
 
-`\tNombre total de décès`
+`\tTotal number of deaths`
 
 Après avoir fait ce remplacement (53 occurrences), sélectionnez tout le texte
 et copiez-collez-le à nouveau dans une feuille de calcul vide.

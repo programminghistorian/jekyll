@@ -39,7 +39,7 @@ doi: 10.46430/phen0048
 
 ### Dynamic websites, static websites, & Jekyll <a id="section0-1"></a>
 
-*Dynamic websites*, such as those created and managed by a content management system such as [Drupal](https://www.drupal.com/), [WordPress](https://wordpress.org/), and [Omeka](https://omeka.org/), pull information from a database to fill in the content on a webpage. When you search for a book on Amazon.com, for example, the search results page you are shown didn’t already exist as a full HTML page; instead, Amazon.com has a template for search results page that includes things all results pages share (like the main menu and Amazon logo), but it queries the database to insert the results of that search you initiated into that template.
+*Dynamic websites*, such as those created and managed by a content management system such as [Drupal](https://en.wikipedia.org/wiki/Drupal), [WordPress](https://wordpress.org/), and [Omeka](https://omeka.org/), pull information from a database to fill in the content on a webpage. When you search for a book on Amazon.com, for example, the search results page you are shown didn’t already exist as a full HTML page; instead, Amazon.com has a template for search results page that includes things all results pages share (like the main menu and Amazon logo), but it queries the database to insert the results of that search you initiated into that template.
 
 *Static websites*, on the other hand, do not use a database to store information; instead, all information to be displayed on each webpage is already contained in an HTML file for that webpage. The HTML pages that make up a static site can be completely written by hand, or you can offload some of this work using something like Jekyll.
 
@@ -59,7 +59,7 @@ Read more about [Jekyll here](http://jekyllrb.com/docs/home/) or [static site ge
 
 ### What are the reasons for using a static website? <a id="section0-3"></a>
 
-Options like [Drupal](https://www.drupal.com/), [WordPress](https://wordpress.org/), and [Omeka](https://omeka.org/) are good for the needs of complex, interactive websites like Amazon or an interactive digital edition of a novel—but for many blogs, project websites, and online portfolios, a static website (such as a website created using Jekyll) can do everything you need while providing some nice perks:
+Options like [Drupal](https://en.wikipedia.org/wiki/Drupal), [WordPress](https://wordpress.org/), and [Omeka](https://omeka.org/) are good for the needs of complex, interactive websites like Amazon or an interactive digital edition of a novel—but for many blogs, project websites, and online portfolios, a static website (such as a website created using Jekyll) can do everything you need while providing some nice perks:
 
 - **Maintenance**: Updates and maintenance are needed far less often (less than once a year vs. weekly-monthly).
 
