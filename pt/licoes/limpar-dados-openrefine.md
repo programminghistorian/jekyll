@@ -35,6 +35,14 @@ doi: 10.46430/phpt0038
 
 {% include toc.html %}
 
+<div class="alert alert-warning">
+<p>Desde que esta lição foi publicada, o Powerhouse Museum mudou de nome e de site. Como consequência, os URLs dos objetos no <em>dataset</em> (por exemplo, <code>http://www.powerhousemuseum.com/collection/database/?irn=331336</code>) agora direcionam para a página inicial do museu, e não para o objeto correspondente. Os objetos podem ser encontrados em URLs com o formato <code>https://collection.powerhouse.com.au/object/331336</code>.</p>
+
+<p>O número do objeto permanece o mesmo, mas o endereço web que o precede mudou: o número que aparecia depois de <code>?irn=</code> no URL antigo aparece agora depois de <code>/object/</code> no novo URL. Para atualizar os links no OpenRefine, selecione <code>Edit cells &gt; Transform</code> na coluna de URLs e introduza <code>"https://collection.powerhouse.com.au/object/" + value.split("irn=")[1]</code>. Isso preservará o número do objeto de cada URL antigo e o acrescentará ao final do novo URL.</p>
+
+<p>Dezembro de 2026.</p>
+</div>
+
 <div class="alert alert-info">
 Nota de Tradução: Alguns termos, por aparecerem constantemente e facilitarem a interpretação das imagens, apenas foram propositadamente traduzidos uma vez e serão colocados entre parênteses em português na primeira vez que surgem.
 </div>
