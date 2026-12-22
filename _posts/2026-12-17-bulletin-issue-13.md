@@ -41,13 +41,13 @@ We're looking for people with:
 
 ## Call for Proposals (English edition)
 
-Our English-language edition is [inviting proposals](https://tinyurl.com/open-call-2026-blog) for new original lessons and translations **until 31st January 2027**.
+Our English-language edition is [inviting proposals](https://tinyurl.com/proposals-2026-blog) for new original lessons and translations **until 31st January 2027**.
 
 **What are the benefits of writing a lesson?**
 Our lessons support readers who want to learn new skills, but the act of writing is also beneficial to authors. Writing to explain a methodology or tool to others deepens your own understanding and knowledge. It empowers your development as a critical, intentional and considered practitioner, and is an opportunity to hone your technical writing skills. We encourage you to write about a method or tool and dataset that you know well, and that you have applied, adapted or advanced in your own work or research.
 
-**Learn more in our blog post: [tinyurl.com/open-call-2026-blog](https://tinyurl.com/open-call-2026-blog)**  
-**Send us your proposal by 31 January 2027: [tinyurl.com/open-call-2026-form](https://tinyurl.com/open-call-2026-form)**
+**Learn more in our blog post: [tinyurl.com/proposals-2026-blog](https://tinyurl.com/proposals-2026-blog)**  
+**Send us your proposal by 31 January 2027: [tinyurl.com/proposals-2026-form](https://tinyurl.com/proposals-2026-form)**
 
 ---
 
